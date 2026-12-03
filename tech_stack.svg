@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650" role="img" aria-labelledby="title desc">
+<title id="title">Soumen Sen — Animated Technical Stack</title>
+<desc id="desc">A futuristic abstract developer command center with an animated neural data core and technology panels.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b17"/><stop offset=".55" stop-color="#101a2d"/><stop offset="1" stop-color="#101027"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35e7ff"/><stop offset="1" stop-color="#6478ff"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#ec70d4"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34d399"/><stop offset="1" stop-color="#67e8a5"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fbbf24"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+  <radialGradient id="core"><stop stop-color="#5eeeff" stop-opacity=".35"/><stop offset=".55" stop-color="#5266ff" stop-opacity=".12"/><stop offset="1" stop-color="#5266ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9fb4db" stroke-opacity=".07"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  <style>
+    text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2px}
+    .muted{fill:#8796b5}.white{fill:#eef4ff}
+    .label{font-size:12px;font-weight:700;letter-spacing:2px;fill:#91a4c8}
+    .heading{font-size:27px;font-weight:750;fill:#f3f7ff}
+    .chip{fill:#111d33;stroke:#334866;stroke-width:1}
+    .chiptext{fill:#e6efff;font-size:13px;font-weight:600}
+    .panel{fill:#0b1427;fill-opacity:.88;stroke:#263b5d;stroke-width:1.2}
+    .node{fill:#081322;stroke:#62eaff;stroke-width:1.6}
+    .enter{opacity:0;animation:enter .7s ease forwards}
+    @keyframes enter{to{opacity:1;transform:translateY(0)}}
+    @keyframes breathe{0%,100%{opacity:.35;transform:scale(.96)}50%{opacity:.85;transform:scale(1.04)}}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @keyframes dash{to{stroke-dashoffset:-120}}
+    @keyframes scan{0%{transform:translateX(-500px)}100%{transform:translateX(1800px)}}
+    @keyframes blink{0%,45%,100%{opacity:.25}50%,85%{opacity:1}}
+    .orbit1{transform-origin:300px 344px;animation:orbit 24s linear infinite}
+    .orbit2{transform-origin:300px 344px;animation:orbit 17s linear infinite reverse}
+    .pulse{transform-origin:300px 344px;animation:breathe 4s ease-in-out infinite}
+    .flow{stroke-dasharray:7 13;animation:dash 8s linear infinite}
+    .scan{animation:scan 8s ease-in-out infinite}
+  </style>
+</defs>
+<!-- canvas -->
+<rect width="1600" height="650" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="650" rx="28" fill="url(#grid)"/>
+<rect x="9" y="9" width="1582" height="632" rx="23" fill="none" stroke="url(#cyan)" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M28 90V32Q28 24 36 24H380M1220 24H1564Q1572 24 1572 32V88M28 560V616Q28 624 36 624H380M1220 624H1564Q1572 624 1572 616V560" fill="none" stroke="#4b6b9a" stroke-opacity=".5"/>
+<!-- left abstract neural engine -->
+<g>
+ <circle cx="300" cy="344" r="210" fill="url(#core)" class="pulse"/>
+ <circle cx="300" cy="344" r="172" fill="none" stroke="#2d4770" stroke-width="1" stroke-dasharray="2 9"/>
+ <circle cx="300" cy="344" r="132" fill="none" stroke="#42618c" stroke-opacity=".55"/>
+ <g class="orbit1" fill="none" stroke="#4bdcf5" stroke-width="1.5" opacity=".8">
+  <ellipse cx="300" cy="344" rx="190" ry="68"/>
+  <ellipse cx="300" cy="344" rx="190" ry="68" transform="rotate(60 300 344)"/>
+  <ellipse cx="300" cy="344" rx="190" ry="68" transform="rotate(120 300 344)"/>
+ </g>
+ <g class="orbit2" fill="none" stroke="#a78bfa" stroke-width="1.2" opacity=".7">
+  <ellipse cx="300" cy="344" rx="145" ry="48" transform="rotate(35 300 344)"/>
+  <ellipse cx="300" cy="344" rx="145" ry="48" transform="rotate(125 300 344)"/>
+ </g>
+ <!-- network links -->
+ <g stroke="#55dff7" stroke-opacity=".42" fill="none">
+  <path d="M300 344L170 245L105 310L180 440L300 344L430 245L492 340L420 455L300 344"/>
+  <path d="M170 245L300 180L430 245M180 440L300 510L420 455M105 310L110 390L180 440M492 340L490 390L420 455"/>
+ </g>
+ <g fill="#68e8ff" filter="url(#glow)">
+  <circle cx="170" cy="245" r="5"/><circle cx="105" cy="310" r="4"/><circle cx="180" cy="440" r="5"/>
+  <circle cx="430" cy="245" r="5"/><circle cx="492" cy="340" r="4"/><circle cx="420" cy="455" r="5"/>
+  <circle cx="300" cy="180" r="4"/><circle cx="300" cy="510" r="4"/>
+ </g>
+ <g>
+  <circle cx="300" cy="344" r="66" fill="#0c1d35" stroke="url(#cyan)" stroke-width="2.5" filter="url(#glow)"/>
+  <circle cx="300" cy="344" r="53" fill="none" stroke="#8beeff" stroke-opacity=".35" stroke-dasharray="3 6"/>
+  <path d="M270 346l18-24 17 14 25-30M270 365h60" fill="none" stroke="#75edff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</g>
+<!-- right title -->
+<g>
+ <text x="570" y="91" font-size="36" font-weight="800" class="white">MY TECH STACK</text>
+ <path d="M570 118H1540" stroke="#2c4162"/>
+</g>
+<!-- data science -->
+<g class="enter" style="animation-delay:.1s">
+ <rect class="panel" x="570" y="130" width="970" height="109" rx="21"/>
+ <path d="M570 175H1540" stroke="#35dfff" stroke-opacity=".18"/>
+ <rect x="570" y="130" width="5" height="104" rx="2" fill="url(#cyan)"/>
+ <text x="594" y="166" class="label" fill="#54ddf7">01  /  DATA SCIENCE</text>
+ <g transform="translate(594 187)">
+  <rect class="chip" width="126" height="40" rx="9"/><text class="chiptext" x="63" y="25" text-anchor="middle">NumPy</text>
+  <rect class="chip" x="137" width="126" height="40" rx="9"/><text class="chiptext" x="200" y="25" text-anchor="middle">Pandas</text>
+  <rect class="chip" x="274" width="145" height="40" rx="9"/><text class="chiptext" x="346" y="25" text-anchor="middle">Matplotlib</text>
+  <rect class="chip" x="430" width="126" height="40" rx="9"/><text class="chiptext" x="493" y="25" text-anchor="middle">Seaborn</text>
+  <rect class="chip" x="567" width="126" height="40" rx="9"/><text class="chiptext" x="630" y="25" text-anchor="middle">SciPy</text>
+  <rect class="chip" x="704" width="147" height="40" rx="9"/><text class="chiptext" x="777" y="25" text-anchor="middle">Scikit-learn</text>
+ </g>
+</g>
+<!-- web -->
+<g class="enter" style="animation-delay:.28s">
+ <rect class="panel" x="570" y="250" width="970" height="150" rx="16"/>
+ <rect x="570" y="250" width="5" height="150" rx="2" fill="url(#violet)"/>
+ <text x="594" y="277" class="label" fill="#c4a2ff">02  /  WEB DEVELOPMENT</text>
+ <g transform="translate(594 295)">
+  <rect class="chip" width="105" height="40" rx="9"/><text class="chiptext" x="52" y="25" text-anchor="middle">HTML5</text>
+  <rect class="chip" x="114" width="95" height="40" rx="9"/><text class="chiptext" x="161" y="25" text-anchor="middle">CSS3</text>
+  <rect class="chip" x="218" width="125" height="40" rx="9"/><text class="chiptext" x="280" y="25" text-anchor="middle">JavaScript</text>
+  <rect class="chip" x="352" width="112" height="40" rx="9"/><text class="chiptext" x="408" y="25" text-anchor="middle">Tailwind</text>
+  <rect class="chip" x="473" width="92" height="40" rx="9"/><text class="chiptext" x="519" y="25" text-anchor="middle">React</text>
+  <rect class="chip" x="574" width="105" height="40" rx="9"/><text class="chiptext" x="626" y="25" text-anchor="middle">Django</text>
+  <rect class="chip" x="688" width="92" height="40" rx="9"/><text class="chiptext" x="734" y="25" text-anchor="middle">Flask</text>
+  <rect class="chip" x="789" width="92" height="40" rx="9"/><text class="chiptext" x="835" y="25" text-anchor="middle">Vite</text>
+  <rect class="chip" x="0" y="52" width="105" height="40" rx="9"/><text class="chiptext" x="52" y="77" text-anchor="middle">GSAP</text>
+  <rect class="chip" x="114" y="52" width="112" height="40" rx="9"/><text class="chiptext" x="170" y="77" text-anchor="middle">DaisyUI</text>
+ </g>
+</g>
+<!-- bottom two panels -->
+<g class="enter" style="animation-delay:.46s">
+ <rect class="panel" x="570" y="408" width="455" height="150" rx="16"/>
+ <rect x="570" y="408" width="5" height="150" rx="2" fill="url(#green)"/>
+ <text x="594" y="436" class="label" fill="#6ee7b7">03  /  PROGRAMMING</text>
+ <g transform="translate(594 456)">
+  <rect class="chip" width="120" height="48" rx="10"/><text class="chiptext" x="60" y="29" text-anchor="middle">Python</text>
+  <rect class="chip" x="132" width="120" height="48" rx="10"/><text class="chiptext" x="192" y="29" text-anchor="middle">C++</text>
+  <rect class="chip" x="264" width="120" height="48" rx="10"/><text class="chiptext" x="324" y="29" text-anchor="middle">C</text>
+ </g>
+</g>
+<g class="enter" style="animation-delay:.62s">
+ <rect class="panel" x="1040" y="408" width="500" height="150" rx="16"/>
+ <rect x="1040" y="408" width="5" height="150" rx="2" fill="url(#amber)"/>
+ <text x="1064" y="436" class="label" fill="#fbbf65">04  /  TOOLS &amp; PLATFORMS</text>
+ <g transform="translate(1064 456)">
+  <rect class="chip" width="100" height="40" rx="9"/><text class="chiptext" x="50" y="25" text-anchor="middle">Git</text>
+  <rect class="chip" x="108" width="100" height="40" rx="9"/><text class="chiptext" x="158" y="25" text-anchor="middle">GitHub</text>
+  <rect class="chip" x="216" width="100" height="40" rx="9"/><text class="chiptext" x="266" y="25" text-anchor="middle">VS Code</text>
+  <rect class="chip" x="324" width="100" height="40" rx="9"/><text class="chiptext" x="374" y="25" text-anchor="middle">Postman</text>
+  <rect class="chip" y="50" width="130" height="40" rx="9"/><text class="chiptext" x="65" y="75" text-anchor="middle">MongoDB</text>
+  <rect class="chip" x="140" y="50" width="130" height="40" rx="9"/><text class="chiptext" x="205" y="75" text-anchor="middle">Firebase</text>
+  <rect class="chip" x="280" y="50" width="130" height="40" rx="9"/><text class="chiptext" x="345" y="75" text-anchor="middle">Arduino</text>
+ </g>
+</g>
+<!-- animated scan, footer -->
+<rect class="scan" x="-400" y="0" width="240" height="650" fill="url(#beam)" opacity=".28" transform="skewX(-18)"/>
+</svg>
